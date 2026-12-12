@@ -23,3 +23,5 @@ package-mode = false
 dev = [
     "pytest (>=9.2.0,<10.0.0)"
 ]
+[tool.poetry]
+package-mode = false
