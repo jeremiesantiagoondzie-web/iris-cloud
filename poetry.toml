@@ -1,0 +1,7 @@
+[virtualenvs]
+in-project = true
+
+[requests]
+max-retries = 10
+[tool.poetry]
+package-mode = false
